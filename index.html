@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="NodPlay — your head is the remote" data-title-hans="NodPlay — 你的头就是遥控器" data-title-hant="NodPlay — 你的頭就是遙控器">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NodPlay — your head is the remote</title>
+<meta name="description" content="NodPlay turns AirPods head motion into playback control. Nod to play or pause, turn left or right to change tracks. 200 handpicked tracks, four moods, optional Apple Music.">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-160.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NodPlay — your head is the remote">
+<meta property="og:description" content="Head-gesture music player for iPhone and AirPods.">
+<meta property="og:image" content="img/promo-hero.jpg">
+<script>
+(function(){var h=document.documentElement,n=null,q=null;
+try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+function m(t){if(!t)return null;t=(''+t).toLowerCase();
+if(t.indexOf('hant')>-1||/^zh-(tw|hk|mo)/.test(t))return 'zh-Hant';
+if(t.indexOf('zh')===0)return 'zh-Hans';if(t.indexOf('en')===0)return 'en';return null}
+n=m(q);if(!n){try{n=m(localStorage.getItem('nodplay.lang'))}catch(e){}}
+if(!n){var L=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];for(var i=0;i<L.length;i++){n=m(L[i]);if(n)break}}
+if(!n)n='en';h.setAttribute('data-lang',n);
+h.setAttribute('lang',n==='zh-Hant'?'zh-Hant':(n==='zh-Hans'?'zh-CN':'en'));
+var t=h.getAttribute('data-title-'+(n==='zh-Hant'?'hant':(n==='zh-Hans'?'hans':'en')));
+if(t)document.title=t;})();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-en">Skip to content</span><span class="l-hans">跳到正文</span><span class="l-hant">跳到正文</span></a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="NodPlay"><span class="brand__dot"></span>NodPlay</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#features"><span class="l-en">Gestures</span><span class="l-hans">手势</span><span class="l-hant">手勢</span></a>
+      <a href="#modes"><span class="l-en">Modes</span><span class="l-hans">模式</span><span class="l-hant">模式</span></a>
+      <a href="#library"><span class="l-en">Library</span><span class="l-hans">曲库</span><span class="l-hant">曲庫</span></a>
+      <a href="#pricing"><span class="l-en">Pricing</span><span class="l-hans">价格</span><span class="l-hant">價格</span></a>
+      <a href="support.html"><span class="l-en">Support</span><span class="l-hans">支持</span><span class="l-hant">支援</span></a>
+    </nav>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-setlang="en" aria-pressed="true">EN</button>
+        <button type="button" data-setlang="zh-Hans" aria-pressed="false">简</button>
+        <button type="button" data-setlang="zh-Hant" aria-pressed="false">繁</button>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="support.html"><span class="l-en">Get help</span><span class="l-hans">获取帮助</span><span class="l-hant">取得協助</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">NodPlay · iPhone + AirPods</p>
+        <h1>
+          <span class="lang-block" data-blk="en">Your head is<br>the <span class="accent">remote.</span></span>
+          <span class="lang-block" data-blk="zh-Hans">你的头，<br>就是<span class="accent">遥控器。</span></span>
+          <span class="lang-block" data-blk="zh-Hant">你的頭，<br>就是<span class="accent">遙控器。</span></span>
+        </h1>
+        <p class="hero__sub">
+          <span class="lang-block" data-blk="en">Nod to play or pause. Turn left or right to change the track. NodPlay turns AirPods head motion into playback control — with 200 handpicked tracks, four moods, and your Apple Music library when you want it.</span>
+          <span class="lang-block" data-blk="zh-Hans">点头播放或暂停，左右转头切换歌曲。NodPlay 把 AirPods 的头部动作变成播放控制：200 首本地精选、四种情绪，想听的时候还能接上 Apple Music。</span>
+          <span class="lang-block" data-blk="zh-Hant">點頭播放或暫停，左右轉頭切換歌曲。NodPlay 把 AirPods 的頭部動作變成播放控制：200 首本地精選、四種情緒，想聽的時候還能接上 Apple Music。</span>
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#features"><span class="l-en">See how it works</span><span class="l-hans">看看怎么用</span><span class="l-hant">看看怎麼用</span></a>
+          <a class="btn btn--ghost" href="#pricing"><span class="l-en">Pricing</span><span class="l-hans">价格</span><span class="l-hant">價格</span></a>
+        </div>
+        <p class="hero__note"><span class="dot"></span>
+          <span class="l-en">iOS 16+ · AirPods Pro, AirPods Max or AirPods 3rd gen+</span>
+          <span class="l-hans">iOS 16+ · 需 AirPods Pro、AirPods Max 或 AirPods（第 3 代及以后）</span>
+          <span class="l-hant">iOS 16+ · 需 AirPods Pro、AirPods Max 或 AirPods（第 3 代及後續）</span>
+        </p>
+      </div>
+      <div class="hero__art">
+        <div class="art-frame">
+          <img src="img/promo-hero.jpg" width="1024" height="1280" alt="NodPlay library: Local Picks 200, Apple Music, and a character wearing AirPods" fetchpriority="high">
+        </div>
+        <div class="hero__badge"><span class="pulse"></span>
+          <span class="l-en">Facing the phone · <b>ready</b></span>
+          <span class="l-hans">已面向手机 · <b>就绪</b></span>
+          <span class="l-hant">已面向手機 · <b>就緒</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div><b>200</b><span><span class="l-en">Local Picks tracks</span><span class="l-hans">首本地精选</span><span class="l-hant">首本地精選</span></span></div>
+        <div><b>4</b><span><span class="l-en">moods</span><span class="l-hans">种情绪</span><span class="l-hant">種情緒</span></span></div>
+        <div><b>2</b><span><span class="l-en">modes · Fixed &amp; On the Go</span><span class="l-hans">种模式 · 固定 / 随身</span><span class="l-hant">種模式 · 固定 / 隨身</span></span></div>
+        <div><b>48h</b><span><span class="l-en">free trial after setup</span><span class="l-hans">校准后免费试用</span><span class="l-hant">校準後免費試用</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GESTURES -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>
+          <span class="lang-block" data-blk="en">Three gestures. Eyes up.</span>
+          <span class="lang-block" data-blk="zh-Hans">三个动作，不用看屏幕。</span>
+          <span class="lang-block" data-blk="zh-Hant">三個動作，不用看螢幕。</span>
+        </h2>
+        <p>
+          <span class="lang-block" data-blk="en">Calibrate once while you face the phone. After that, the AirPods already in your ears are the remote — no tapping, no unlocking, no switching apps.</span>
+          <span class="lang-block" data-blk="zh-Hans">正对手机校准一次，之后耳机就是遥控器——不用点屏幕、不用解锁、不用切 App。</span>
+          <span class="lang-block" data-blk="zh-Hant">正對手機校準一次，之後耳機就是遙控器——不用點螢幕、不用解鎖、不用切 App。</span>
+        </p>
+      </div>
+      <div class="grid3">
+        <div class="g-card">
+          <span class="num">01</span>
+          <div class="g-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg>
+          </div>
+          <h3><span class="l-en">Nod</span><span class="l-hans">点头</span><span class="l-hant">點頭</span></h3>
+          <p><span class="l-en">Play or pause with one clean nod.</span><span class="l-hans">轻轻点一下头，播放或暂停。</span><span class="l-hant">輕輕點一下頭，播放或暫停。</span></p>
+        </div>
+        <div class="g-card">
+          <span class="num">02</span>
+          <div class="g-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="m10 6-6 6 6 6"/></svg>
+          </div>
+          <h3><span class="l-en">Turn left</span><span class="l-hans">左转头</span><span class="l-hant">左轉頭</span></h3>
+          <p><span class="l-en">Previous track.</span><span class="l-hans">上一首。</span><span class="l-hant">上一首。</span></p>
+        </div>
+        <div class="g-card">
+          <span class="num">03</span>
+          <div class="g-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+          </div>
+          <h3><span class="l-en">Turn right</span><span class="l-hans">右转头</span><span class="l-hant">右轉頭</span></h3>
+          <p><span class="l-en">Next track.</span><span class="l-hans">下一首。</span><span class="l-hant">下一首。</span></p>
+        </div>
+      </div>
+      <p class="sec-note" style="margin-top:18px;font-size:13px;color:var(--faint)">
+        <span class="lang-block" data-blk="en">Fixed Mode registers gestures only while you face the phone. In On the Go, the phone can stay in your pocket.</span>
+        <span class="lang-block" data-blk="zh-Hans">固定模式只在面向手机时识别动作；随身模式下，手机放口袋就好。</span>
+        <span class="lang-block" data-blk="zh-Hant">固定模式只在面向手機時辨識動作；隨身模式下，手機放口袋就好。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- MODES -->
+  <section class="section section--tight" id="modes" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>
+          <span class="lang-block" data-blk="en">At the desk, or on your feet.</span>
+          <span class="lang-block" data-blk="zh-Hans">坐着听，还是走着听。</span>
+          <span class="lang-block" data-blk="zh-Hant">坐著聽，還是走著聽。</span>
+        </h2>
+        <p>
+          <span class="lang-block" data-blk="en">Two modes built for two very different postures. Switch any time from the player.</span>
+          <span class="lang-block" data-blk="zh-Hans">两种模式对应两种姿势，随时在播放页切换。</span>
+          <span class="lang-block" data-blk="zh-Hant">兩種模式對應兩種姿勢，隨時在播放頁切換。</span>
+        </p>
+      </div>
+      <div class="modes">
+        <article class="mode">
+          <div class="mode__art">
+            <span class="mode__tag"><span class="dot"></span><span class="l-en">Fixed Mode</span><span class="l-hans">固定模式</span><span class="l-hant">固定模式</span></span>
+            <img src="img/promo-fixed-card.jpg" width="1024" height="1178" loading="lazy" alt="A character at a desk with a phone on a stand and green head-motion arrows">
+          </div>
+          <div class="mode__body">
+            <h3><span class="l-en">Desk &amp; dock</span><span class="l-hans">桌面与支架</span><span class="l-hant">桌面與支架</span></h3>
+            <p>
+              <span class="lang-block" data-blk="en">Phone on a stand, hands on the keyboard. Face the phone and head control stays live. Look away and it pauses; face it again and it resumes.</span>
+              <span class="lang-block" data-blk="zh-Hans">手机立在支架上，手放在键盘上。面向手机时头部控制生效；转头离开会暂停，面向手机自动恢复。</span>
+              <span class="lang-block" data-blk="zh-Hant">手機立在支架上，手放在鍵盤上。面向手機時頭部控制生效；轉頭離開會暫停，面向手機自動恢復。</span>
+            </p>
+            <ul>
+              <li><span class="l-en">Best for desk, kitchen counter and dock</span><span class="l-hans">适合书桌、厨房台面和充电支架</span><span class="l-hant">適合書桌、廚房檯面和充電支架</span></li>
+              <li><span class="l-en">Pauses when you look away, resumes when you face it</span><span class="l-hans">离开视线暂停，转回来继续</span><span class="l-hant">離開視線暫停，轉回來繼續</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="mode">
+          <div class="mode__art">
+            <span class="mode__tag"><span class="dot"></span><span class="l-en">On the Go</span><span class="l-hans">随身模式</span><span class="l-hant">隨身模式</span></span>
+            <img src="img/promo-on-the-go-card.jpg" width="1024" height="1178" loading="lazy" alt="A character walking with a coffee, phone glowing in a pocket and a player card floating beside">
+          </div>
+          <div class="mode__body">
+            <h3><span class="l-en">Walking &amp; pocket</span><span class="l-hans">走路与口袋</span><span class="l-hant">走路與口袋</span></h3>
+            <p>
+              <span class="lang-block" data-blk="en">Walking, commuting, doing the dishes. The phone can stay in your pocket — no need to line it up with your face.</span>
+              <span class="lang-block" data-blk="zh-Hans">走路、通勤、洗碗的时候。手机放在口袋里就好，不用对准脸。</span>
+              <span class="lang-block" data-blk="zh-Hant">走路、通勤、洗碗的時候。手機放在口袋裡就好，不用對準臉。</span>
+            </p>
+            <ul>
+              <li><span class="l-en">No need to face the phone</span><span class="l-hans">手机随身，无需对准</span><span class="l-hant">手機隨身，無需對準</span></li>
+              <li><span class="l-en">Keeps working while you move</span><span class="l-hans">走动中也能识别</span><span class="l-hant">走動中也能辨識</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="section" id="library">
+    <div class="wrap library">
+      <div>
+        <h2 style="font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;margin:0 0 16px">
+          <span class="lang-block" data-blk="en">200 tracks.<br>Four moods.<br>No signal required.</span>
+          <span class="lang-block" data-blk="zh-Hans">200 首。<br>四种情绪。<br>不用联网。</span>
+          <span class="lang-block" data-blk="zh-Hant">200 首。<br>四種情緒。<br>不用連網。</span>
+        </h2>
+        <p style="color:var(--muted);margin:0 0 6px;max-width:48ch">
+          <span class="lang-block" data-blk="en">Local Picks ships inside the app: 200 tracks in Chill, Calm, Energetic and Funk. No account, no stream, no data bill. Connect Apple Music when you want your own playlists — NodPlay reads it, never edits it.</span>
+          <span class="lang-block" data-blk="zh-Hans">本地精选直接打包在 App 里：Chill、Calm、Energetic、Funk 四种情绪共 200 首。不用账号、不用流媒体、不耗流量。想听自己的歌单时再连接 Apple Music——只读取，不改动。</span>
+          <span class="lang-block" data-blk="zh-Hant">本地精選直接打包在 App 裡：Chill、Calm、Energetic、Funk 四種情緒共 200 首。不用帳號、不用串流、不耗流量。想聽自己的歌單時再連接 Apple Music——只讀取，不改動。</span>
+        </p>
+        <div class="moods" aria-label="Moods">
+          <span class="mood mood--chill"><i></i>Chill</span>
+          <span class="mood mood--calm"><i></i>Calm</span>
+          <span class="mood mood--energetic"><i></i>Energetic</span>
+          <span class="mood mood--funk"><i></i>Funk</span>
+        </div>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+            <span><span class="lang-block" data-blk="en"><b>200 bundled tracks</b>, licensed under CC0 1.0 and CC BY 3.0, credited in-app.</span><span class="lang-block" data-blk="zh-Hans"><b>200 首内置曲目</b>，采用 CC0 1.0 与 CC BY 3.0 授权，App 内逐首署名。</span><span class="lang-block" data-blk="zh-Hant"><b>200 首內建曲目</b>，採用 CC0 1.0 與 CC BY 3.0 授權，App 內逐首署名。</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+            <span><span class="lang-block" data-blk="en"><b>Apple Music, optional.</b> Connected through MusicKit; your library, playlists and history stay untouched.</span><span class="lang-block" data-blk="zh-Hans"><b>Apple Music 可选。</b>通过 MusicKit 连接，资料库、歌单和收听记录都不改动。</span><span class="lang-block" data-blk="zh-Hant"><b>Apple Music 可選。</b>透過 MusicKit 連接，資料庫、歌單和收聽記錄都不改動。</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+            <span><span class="lang-block" data-blk="en"><b>Works offline.</b> No account, no ads, no feed to scroll.</span><span class="lang-block" data-blk="zh-Hans"><b>离线可用。</b>不用账号、没有广告、没有信息流。</span><span class="lang-block" data-blk="zh-Hant"><b>離線可用。</b>不用帳號、沒有廣告、沒有資訊流。</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+            <span><span class="lang-block" data-blk="en"><b>Head control needs supported AirPods:</b> AirPods Pro, AirPods Max, or AirPods 3rd gen or later.</span><span class="lang-block" data-blk="zh-Hans"><b>头部控制需支持的 AirPods：</b>AirPods Pro、AirPods Max 或 AirPods（第 3 代及以后）。</span><span class="lang-block" data-blk="zh-Hant"><b>頭部控制需支援的 AirPods：</b>AirPods Pro、AirPods Max 或 AirPods（第 3 代及後續）。</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>
+          <span class="lang-block" data-blk="en">Free to listen. One purchase to nod.</span>
+          <span class="lang-block" data-blk="zh-Hans">听歌免费，点头一次买断。</span>
+          <span class="lang-block" data-blk="zh-Hant">聽歌免費，點頭一次買斷。</span>
+        </h2>
+        <p>
+          <span class="lang-block" data-blk="en">Head control is a one-time purchase after a 48-hour trial that starts when you finish calibration. No subscription, ever.</span>
+          <span class="lang-block" data-blk="zh-Hans">头部控制在完成校准后有 48 小时试用，试用结束一次性解锁。没有订阅。</span>
+          <span class="lang-block" data-blk="zh-Hant">頭部控制在完成校準後有 48 小時試用，試用結束一次性解鎖。沒有訂閱。</span>
+        </p>
+      </div>
+      <div class="price-panel">
+        <div class="price-grid">
+          <div>
+            <p class="eyebrow" style="margin:0 0 10px"><span class="l-en">One-time unlock</span><span class="l-hans">一次买断</span><span class="l-hant">一次買斷</span></p>
+            <div class="price-big"><span class="amount">$1.99</span><span class="cur">USD</span></div>
+            <p class="price-note"><span class="l-en">Charged once. Price shown in your local currency at checkout.</span><span class="l-hans">只扣一次，结账时按你所在地区的货币显示。</span><span class="l-hant">只扣一次，結帳時按你所在地區的貨幣顯示。</span></p>
+            <div class="hero__actions" style="margin-bottom:0">
+              <a class="btn btn--solid" href="support.html"><span class="l-en">Read the FAQ</span><span class="l-hans">查看常见问题</span><span class="l-hant">查看常見問題</span></a>
+              <a class="btn btn--ghost" href="terms.html"><span class="l-en">Terms</span><span class="l-hans">使用条款</span><span class="l-hant">使用條款</span></a>
+            </div>
+          </div>
+          <div>
+            <ul class="price-list">
+              <li><span class="l-en">Local Picks &amp; Apple Music playback</span><span class="l-hans">本地精选与 Apple Music 播放</span><span class="l-hant">本地精選與 Apple Music 播放</span><b><span class="l-en">Free</span><span class="l-hans">免费</span><span class="l-hant">免費</span></b></li>
+              <li><span class="l-en">Calibration · Fixed · On the Go</span><span class="l-hans">校准 · 固定 · 随身</span><span class="l-hant">校準 · 固定 · 隨身</span><b><span class="l-en">Free</span><span class="l-hans">免费</span><span class="l-hant">免費</span></b></li>
+              <li><span class="l-en">Head-control trial</span><span class="l-hans">头部控制试用</span><span class="l-hant">頭部控制試用</span><b><span class="l-en">48 hours</span><span class="l-hans">48 小时</span><span class="l-hant">48 小時</span></b></li>
+              <li><span class="l-en">Permanent head-control unlock</span><span class="l-hans">头部控制永久解锁</span><span class="l-hant">頭部控制永久解鎖</span><b><span class="l-en">$1.99 once</span><span class="l-hans">$1.99 一次</span><span class="l-hant">$1.99 一次</span></b></li>
+              <li><span class="l-en">Subscriptions</span><span class="l-hans">订阅</span><span class="l-hant">訂閱</span><b><span class="l-en">None</span><span class="l-hans">无</span><span class="l-hant">無</span></b></li>
+            </ul>
+            <p style="margin:16px 0 0;font-size:12.5px;color:var(--faint);line-height:1.65">
+              <span class="lang-block" data-blk="en">Purchases are tied to your Apple ID. Reinstall or switch phones, then tap Restore Purchase. Apple handles billing and refunds.</span>
+              <span class="lang-block" data-blk="zh-Hans">购买绑定 Apple ID。换机或重装后点「恢复购买」即可。付款与退款由 Apple 处理。</span>
+              <span class="lang-block" data-blk="zh-Hant">購買綁定 Apple ID。換機或重裝後點「恢復購買」即可。付款與退款由 Apple 處理。</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="section" id="privacy" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>
+          <span class="lang-block" data-blk="en">Your head stays yours.</span>
+          <span class="lang-block" data-blk="zh-Hans">你的头部数据，只属于你。</span>
+          <span class="lang-block" data-blk="zh-Hant">你的頭部資料，只屬於你。</span>
+        </h2>
+        <p>
+          <span class="lang-block" data-blk="en">NodPlay works on-device. Head motion is read in memory to detect gestures and is never uploaded, stored on a server or sold.</span>
+          <span class="lang-block" data-blk="zh-Hans">NodPlay 全程在本机运行。头部动作只在内存中用于识别手势，不上传、不上服务器、不出售。</span>
+          <span class="lang-block" data-blk="zh-Hant">NodPlay 全程在本機執行。頭部動作只在記憶體中用於辨識手勢，不上傳、不上伺服器、不出售。</span>
+        </p>
+      </div>
+      <div class="privacy-grid">
+        <div class="p-card"><h3><span class="l-en">Head motion</span><span class="l-hans">头部动作</span><span class="l-hant">頭部動作</span></h3><p><span class="l-en">Read live from AirPods via CMHeadphoneMotionManager and processed in memory. Nothing leaves the phone.</span><span class="l-hans">通过 CMHeadphoneMotionManager 从 AirPods 实时读取，在内存中处理。数据不离开手机。</span><span class="l-hant">透過 CMHeadphoneMotionManager 從 AirPods 即時讀取，在記憶體中處理。資料不離開手機。</span></p></div>
+        <div class="p-card"><h3><span class="l-en">No account</span><span class="l-hans">不需要账号</span><span class="l-hant">不需要帳號</span></h3><p><span class="l-en">No sign-up, no email, no profile. Open the app and play.</span><span class="l-hans">不用注册、不留邮箱、没有账号资料。打开就能听。</span><span class="l-hant">不用註冊、不留電子郵件、沒有帳號資料。打開就能聽。</span></p></div>
+        <div class="p-card"><h3><span class="l-en">No tracking</span><span class="l-hans">没有追踪</span><span class="l-hant">沒有追蹤</span></h3><p><span class="l-en">No analytics SDKs, no advertising IDs, no third-party trackers.</span><span class="l-hans">没有分析 SDK、没有广告标识、没有第三方追踪。</span><span class="l-hant">沒有分析 SDK、沒有廣告識別碼、沒有第三方追蹤。</span></p></div>
+        <div class="p-card"><h3><span class="l-en">Apple Music</span><span class="l-hans">Apple Music</span><span class="l-hant">Apple Music</span></h3><p><span class="l-en">Connected through MusicKit. Playlists, favourites and listening history are never modified.</span><span class="l-hans">通过 MusicKit 连接，歌单、收藏和收听记录从不修改。</span><span class="l-hant">透過 MusicKit 連接，歌單、收藏和收聽記錄從不修改。</span></p></div>
+        <div class="p-card"><h3><span class="l-en">Purchases</span><span class="l-hans">购买</span><span class="l-hant">購買</span></h3><p><span class="l-en">Handled by Apple. Receipts are verified on-device; card details never reach us.</span><span class="l-hans">由 Apple 处理。收据在本机校验，我们接触不到银行卡信息。</span><span class="l-hant">由 Apple 處理。收據在本機驗證，我們接觸不到信用卡資料。</span></p></div>
+        <div class="p-card"><h3><span class="l-en">Diagnostics</span><span class="l-hans">诊断日志</span><span class="l-hant">診斷日誌</span></h3><p><span class="l-en">Optional, off by default, and only shared if you choose to.</span><span class="l-hans">可选，默认关闭，只有你主动分享才会发出。</span><span class="l-hant">可選，預設關閉，只有你主動分享才會發出。</span></p></div>
+      </div>
+      <p style="margin:22px 0 0;font-size:13.5px"><a href="privacy.html" style="text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(201,249,75,.5)"><span class="l-en">Read the full privacy policy →</span><span class="l-hans">阅读完整隐私政策 →</span><span class="l-hant">閱讀完整隱私權政策 →</span></a></p>
+    </div>
+  </section>
+
+  <!-- REQUIREMENTS -->
+  <section class="section section--tight" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:28px">
+        <h2 style="font-size:26px">
+          <span class="lang-block" data-blk="en">What you need</span>
+          <span class="lang-block" data-blk="zh-Hans">需要准备什么</span>
+          <span class="lang-block" data-blk="zh-Hant">需要準備什麼</span>
+        </h2>
+      </div>
+      <div class="req">
+        <div><h3><span class="l-en">iPhone</span><span class="l-hans">iPhone</span><span class="l-hant">iPhone</span></h3><p><span class="l-en">iOS 16 or later.</span><span class="l-hans">iOS 16 或更新版本。</span><span class="l-hant">iOS 16 或更新版本。</span></p></div>
+        <div><h3><span class="l-en">AirPods</span><span class="l-hans">AirPods</span><span class="l-hant">AirPods</span></h3><p><span class="l-en">AirPods Pro, AirPods Max, or AirPods 3rd gen or later, for head control.</span><span class="l-hans">头部控制需要 AirPods Pro、AirPods Max 或 AirPods（第 3 代及以后）。</span><span class="l-hant">頭部控制需要 AirPods Pro、AirPods Max 或 AirPods（第 3 代及後續）。</span></p></div>
+        <div><h3><span class="l-en">Motion access</span><span class="l-hans">运动权限</span><span class="l-hant">動作權限</span></h3><p><span class="l-en">Allowed once in Settings → Privacy &amp; Security → Motion &amp; Fitness.</span><span class="l-hans">在「设置 → 隐私与安全性 → 运动与健身」中允许一次。</span><span class="l-hant">在「設定 → 隱私權與安全性 → 動作與健身」中允許一次。</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="max-width:820px;margin-left:auto;margin-right:auto">
+        <h2>
+          <span class="lang-block" data-blk="en">Questions, answered.</span>
+          <span class="lang-block" data-blk="zh-Hans">常见问题</span>
+          <span class="lang-block" data-blk="zh-Hant">常見問題</span>
+        </h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary><span class="l-en">Do I need AirPods to use NodPlay?</span><span class="l-hans">用 NodPlay 一定要 AirPods 吗？</span><span class="l-hant">用 NodPlay 一定要 AirPods 嗎？</span></summary>
+          <div class="a"><p><span class="l-en">You can play Local Picks and Apple Music with any headphones or speaker. Head gestures require AirPods Pro, AirPods Max or AirPods 3rd gen or later.</span><span class="l-hans">本地精选和 Apple Music 可以用任何耳机或音箱播放。手势控制需要 AirPods Pro、AirPods Max 或 AirPods（第 3 代及以后）。</span><span class="l-hant">本地精選和 Apple Music 可以用任何耳機或喇叭播放。手勢控制需要 AirPods Pro、AirPods Max 或 AirPods（第 3 代及後續）。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">What's free, and what costs money?</span><span class="l-hans">哪些免费，哪些收费？</span><span class="l-hant">哪些免費，哪些收費？</span></summary>
+          <div class="a"><p><span class="l-en">Calibration, both modes, Local Picks and Apple Music playback are free. Head-gesture control is free for 48 hours from your first successful calibration, then unlocked once for US$1.99.</span><span class="l-hans">校准、两种模式、本地精选和 Apple Music 播放都免费。手势控制在首次校准成功后免费试用 48 小时，之后 US$1.99 一次买断。</span><span class="l-hant">校準、兩種模式、本地精選和 Apple Music 播放都免費。手勢控制在首次校準成功後免費試用 48 小時，之後 US$1.99 一次買斷。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">Is it a subscription?</span><span class="l-hans">是订阅制吗？</span><span class="l-hant">是訂閱制嗎？</span></summary>
+          <div class="a"><p><span class="l-en">No. It is one non-consumable purchase, tied to your Apple ID. Use Restore Purchase after a reinstall or on a new phone.</span><span class="l-hans">不是。一次性非消耗型购买，绑定 Apple ID。重装或换机后用「恢复购买」找回。</span><span class="l-hant">不是。一次性非消耗型購買，綁定 Apple ID。重裝或換機後用「恢復購買」找回。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">Does it change my Apple Music library?</span><span class="l-hans">会改动我的 Apple Music 资料库吗？</span><span class="l-hant">會改動我的 Apple Music 資料庫嗎？</span></summary>
+          <div class="a"><p><span class="l-en">No. NodPlay reads what MusicKit exposes and never edits playlists, favourites or listening history.</span><span class="l-hans">不会。NodPlay 只读取 MusicKit 提供的内容，从不修改歌单、收藏或收听记录。</span><span class="l-hant">不會。NodPlay 只讀取 MusicKit 提供的內容，從不修改歌單、收藏或收聽記錄。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">Where does my head data go?</span><span class="l-hans">头部数据去了哪里？</span><span class="l-hant">頭部資料去了哪裡？</span></summary>
+          <div class="a"><p><span class="l-en">Nowhere. Motion is processed in memory on the iPhone and is not uploaded, stored on a server or shared.</span><span class="l-hans">哪儿也不去。动作只在 iPhone 内存中处理，不上传、不存服务器、不共享。</span><span class="l-hant">哪裡也不去。動作只在 iPhone 記憶體中處理，不上傳、不存伺服器、不共享。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">Can I use gestures while driving?</span><span class="l-hans">开车时可以用手势吗？</span><span class="l-hant">開車時可以用手勢嗎？</span></summary>
+          <div class="a"><p><span class="l-en">No. Head gestures are for desk and walking use. Do not control playback with gestures while driving or cycling.</span><span class="l-hans">不可以。手势控制用于桌面和步行场景。驾驶或骑行时请勿用手势操作播放。</span><span class="l-hant">不可以。手勢控制用於桌面和步行情境。駕駛或騎乘時請勿用手勢操作播放。</span></p></div>
+        </details>
+        <details>
+          <summary><span class="l-en">Why isn't it on sale in my region?</span><span class="l-hans">为什么我所在的地区买不到？</span><span class="l-hant">為什麼我所在的地區買不到？</span></summary>
+          <div class="a"><p><span class="l-en">NodPlay 1.0 launches outside mainland China first. Availability depends on your App Store region; more regions will follow.</span><span class="l-hans">NodPlay 1.0 首发不包含中国大陆，能否购买取决于你的 App Store 地区，之后会陆续开放更多地区。</span><span class="l-hant">NodPlay 1.0 首發不包含中國大陸，能否購買取決於你的 App Store 地區，之後會陸續開放更多地點。</span></p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <h2>
+        <span class="lang-block" data-blk="en">Put the headphones on.</span>
+        <span class="lang-block" data-blk="zh-Hans">戴上耳机，开始点头。</span>
+        <span class="lang-block" data-blk="zh-Hant">戴上耳機，開始點頭。</span>
+      </h2>
+      <p>
+        <span class="lang-block" data-blk="en">Nod. Turn. Keep your hands where they are. NodPlay 1.0 is in review for the App Store — the download link goes live here on approval.</span>
+        <span class="lang-block" data-blk="zh-Hans">点头、转头，手不用离开。NodPlay 1.0 正在 App Store 审核中，通过后这里会换成下载链接。</span>
+        <span class="lang-block" data-blk="zh-Hant">點頭、轉頭，手不用離開。NodPlay 1.0 正在 App Store 審核中，通過後這裡會換成下載連結。</span>
+      </p>
+      <div class="actions">
+        <a class="btn btn--solid" href="support.html"><span class="l-en">Release updates &amp; support</span><span class="l-hans">上线动态与支持</span><span class="l-hant">上線動態與支援</span></a>
+        <a class="btn btn--ghost" href="privacy.html"><span class="l-en">Privacy policy</span><span class="l-hans">隐私政策</span><span class="l-hant">隱私權政策</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html"><span class="brand__dot"></span>NodPlay</a>
+        <p><span class="l-en">Head-gesture music player for iPhone and AirPods.</span><span class="l-hans">为 iPhone 与 AirPods 打造的头部手势音乐播放器。</span><span class="l-hant">為 iPhone 與 AirPods 打造的頭部手勢音樂播放器。</span></p>
+      </div>
+      <div class="footer__links">
+        <div>
+          <h4><span class="l-en">Product</span><span class="l-hans">产品</span><span class="l-hant">產品</span></h4>
+          <a href="#features"><span class="l-en">Gestures</span><span class="l-hans">手势</span><span class="l-hant">手勢</span></a>
+          <a href="#modes"><span class="l-en">Modes</span><span class="l-hans">模式</span><span class="l-hant">模式</span></a>
+          <a href="#library"><span class="l-en">Library</span><span class="l-hans">曲库</span><span class="l-hant">曲庫</span></a>
+          <a href="#pricing"><span class="l-en">Pricing</span><span class="l-hans">价格</span><span class="l-hant">價格</span></a>
+        </div>
+        <div>
+          <h4><span class="l-en">Legal &amp; help</span><span class="l-hans">条款与帮助</span><span class="l-hant">條款與協助</span></h4>
+          <a href="privacy.html"><span class="l-en">Privacy Policy</span><span class="l-hans">隐私政策</span><span class="l-hant">隱私權政策</span></a>
+          <a href="terms.html"><span class="l-en">Terms of Use</span><span class="l-hans">使用条款</span><span class="l-hant">使用條款</span></a>
+          <a href="support.html"><span class="l-en">Support &amp; FAQ</span><span class="l-hans">支持与常见问题</span><span class="l-hant">支援與常見問題</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 NodPlay</span>
+      <span><span class="l-en">Apple, AirPods, Apple Music and App Store are trademarks of Apple Inc. AirPods are required for head control. Music licensed under CC0 1.0 and CC BY 3.0, credited in-app.</span><span class="l-hans">Apple、AirPods、Apple Music、App Store 是 Apple Inc. 的商标。头部控制需要 AirPods。音乐采用 CC0 1.0 与 CC BY 3.0 授权，App 内逐首署名。</span><span class="l-hant">Apple、AirPods、Apple Music、App Store 是 Apple Inc. 的商標。頭部控制需要 AirPods。音樂採用 CC0 1.0 與 CC BY 3.0 授權，App 內逐首署名。</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/lang.js"></script>
+</body>
+</html>

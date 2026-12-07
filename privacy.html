@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Privacy Policy — NodPlay" data-title-hans="隐私政策 — NodPlay" data-title-hant="隱私權政策 — NodPlay">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — NodPlay</title>
+<meta name="description" content="NodPlay privacy policy: no servers of our own, no collection, no upload.">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="img/favicon.png">
+<script>
+(function(){var h=document.documentElement,n=null,q=null;
+try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+function m(t){if(!t)return null;t=(''+t).toLowerCase();
+if(t.indexOf('hant')>-1||/^zh-(tw|hk|mo)/.test(t))return 'zh-Hant';
+if(t.indexOf('zh')===0)return 'zh-Hans';if(t.indexOf('en')===0)return 'en';return null}
+n=m(q);if(!n){try{n=m(localStorage.getItem('nodplay.lang'))}catch(e){}}
+if(!n){var L=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];for(var i=0;i<L.length;i++){n=m(L[i]);if(n)break}}
+if(!n)n='en';h.setAttribute('data-lang',n);
+h.setAttribute('lang',n==='zh-Hant'?'zh-Hant':(n==='zh-Hans'?'zh-CN':'en'));
+var t=h.getAttribute('data-title-'+(n==='zh-Hant'?'hant':(n==='zh-Hans'?'hans':'en')));
+if(t)document.title=t;})();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-en">Skip to content</span><span class="l-hans">跳到正文</span><span class="l-hant">跳到正文</span></a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="NodPlay"><span class="brand__dot"></span>NodPlay</a>
+    <nav class="nav__links" aria-label="Legal">
+      <a href="privacy.html" aria-current="page"><span class="l-en">Privacy</span><span class="l-hans">隐私政策</span><span class="l-hant">隱私權政策</span></a>
+      <a href="terms.html"><span class="l-en">Terms</span><span class="l-hans">使用条款</span><span class="l-hant">使用條款</span></a>
+      <a href="support.html"><span class="l-en">Support</span><span class="l-hans">支持</span><span class="l-hant">支援</span></a>
+      <a href="index.html"><span class="l-en">Home</span><span class="l-hans">返回首页</span><span class="l-hant">返回首頁</span></a>
+    </nav>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-setlang="en" aria-pressed="true">EN</button>
+        <button type="button" data-setlang="zh-Hans" aria-pressed="false">简</button>
+        <button type="button" data-setlang="zh-Hant" aria-pressed="false">繁</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="legal">
+  <div class="wrap--narrow">
+
+    <!-- ENGLISH -->
+    <article class="lang-block" data-blk="en">
+      <p class="eyebrow">Legal · Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective December 7, 2026 · NodPlay for iOS, version 1.0</p>
+      <p class="lead">NodPlay is a head-gesture music player for iPhone. In one sentence: <strong>NodPlay has no servers of its own and does not collect or upload your personal data.</strong></p>
+      <p class="lead">This policy explains what information the app touches, why, and how you stay in control.</p>
+
+      <div class="box">
+        <p><strong>Operator:</strong> the independent developer of NodPlay (“we”, “us”)</p>
+        <p><strong>Contact:</strong> <a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+      </div>
+
+      <h2>1. Information the app handles</h2>
+
+      <h3>1.1 Head motion (Motion &amp; Fitness)</h3>
+      <p>With your permission, NodPlay reads headphone motion from your AirPods through Apple’s CMHeadphoneMotionManager to detect nods and head turns and control playback. Both Fixed Mode and On the Go use the same motion stream. The data is processed in memory in real time; it is <strong>not written to disk and not uploaded</strong>.</p>
+      <p>You can revoke Motion &amp; Fitness access for NodPlay at any time in iOS Settings → Privacy &amp; Security → Motion &amp; Fitness. Head control will stop working; other features are unaffected.</p>
+
+      <h3>1.2 Apple Music (MusicKit)</h3>
+      <p>If you authorize it, NodPlay uses Apple’s MusicKit to read your Apple Music playlists, recommendations and recently played items so it can show and play them in the app. NodPlay <strong>does not modify your library</strong> and does not send this data to our servers — we have none.</p>
+      <p>Your use of Apple Music is governed by Apple’s terms and privacy policy. You can revoke NodPlay’s access to Media &amp; Apple Music in iOS Settings at any time.</p>
+
+      <h3>1.3 Local library and preferences</h3>
+      <p>Built-in tracks, the mode you pick (Fixed or On the Go), detection sensitivity, language and similar settings are stored on your device in the app sandbox and UserDefaults. The trial start date and unlock state are kept in the Keychain, with UserDefaults as a fallback. Deleting the app deletes these local values.</p>
+
+      <h3>1.4 Purchases</h3>
+      <p>Head control can be tried free for 48 hours from your first successful calibration. After the trial, a single non-consumable purchase through Apple In-App Purchase (StoreKit) unlocks it permanently. Apple processes payment; we <strong>never see</strong> your payment method, billing address or Apple Account password. The app stores only the trial and unlock state on your device so the unlock survives relaunches and can be restored.</p>
+
+      <h3>1.5 Diagnostics and crash records</h3>
+      <p>To help troubleshoot, NodPlay keeps run logs, gesture session logs and crash records locally. They stay in the app sandbox, are <strong>never uploaded automatically</strong>, and leave the device only if you export them yourself.</p>
+
+      <h3>1.6 What we do not collect</h3>
+      <ul>
+        <li>Name, phone number, email address or postal address;</li>
+        <li>Location, contacts, photos or microphone content;</li>
+        <li>Advertising identifiers (IDFA/IDFV) or advertising data;</li>
+        <li>Cross-app or cross-site browsing or usage behavior.</li>
+      </ul>
+      <p>NodPlay contains no third-party advertising SDKs and no third-party analytics SDKs. We do not track you in any form.</p>
+
+      <h2>2. Third parties</h2>
+      <ul>
+        <li><strong>Apple</strong>: App Store and StoreKit for payments, MusicKit for Apple Music data, and iOS for the Motion &amp; Fitness permission. Apple’s handling of that information is governed by its privacy policy (<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>).</li>
+        <li>Other than Apple, NodPlay does not provide or share your information with any third party.</li>
+      </ul>
+
+      <h2>3. Storage and international transfers</h2>
+      <p>NodPlay has no servers of its own and transmits no personal data to any server, so we do not transfer personal information across borders. On-device data remains on your device until you delete the app or clear the relevant data.</p>
+
+      <h2>4. Your choices and rights</h2>
+      <ul>
+        <li><strong>Deletion:</strong> delete the app to remove all on-device data. Purchase records are held by Apple and can be viewed in your App Store account.</li>
+        <li><strong>Revoking access:</strong> turn off Motion &amp; Fitness or Media &amp; Apple Music for NodPlay in iOS Settings.</li>
+        <li><strong>Questions or complaints:</strong> contact us at the email below. We will respond within a reasonable time.</li>
+      </ul>
+
+      <h2>5. Children</h2>
+      <p>NodPlay does not collect personal information from children and does not knowingly collect personal information from children under 14. If you believe we hold such information, contact us and we will address it promptly.</p>
+
+      <h2>6. Changes</h2>
+      <p>We may update this policy. The updated version will be posted on this page with a new effective date. Material changes affecting your rights will be highlighted in the app or prominently on this page.</p>
+
+      <h2>7. Governing law</h2>
+      <p>This policy is governed by the laws of the People’s Republic of China, without regard to conflict-of-laws rules. Mandatory consumer-protection laws in your country or region may give you additional rights, which this policy does not exclude.</p>
+
+      <h2>8. Contact</h2>
+      <p>Email: <a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+    </article>
+
+    <!-- 简体中文 -->
+    <article class="lang-block" data-blk="zh-Hans">
+      <p class="eyebrow">法律 · 隐私</p>
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期 2026 年 12 月 7 日 · 适用于 NodPlay iOS App 1.0</p>
+      <p class="lead">NodPlay 是一款运行在 iPhone 上的头部手势音乐播放器。一句话说明：<strong>NodPlay 没有自有服务器，不收集、不上传你的个人数据。</strong></p>
+      <p class="lead">本政策说明 NodPlay 会接触哪些信息、为什么接触，以及你如何控制它们。</p>
+
+      <div class="box">
+        <p><strong>运营者：</strong>NodPlay 独立开发者（以下简称“我们”）</p>
+        <p><strong>联系邮箱：</strong><a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+      </div>
+
+      <h2>一、我们处理的信息</h2>
+
+      <h3>1. 头部姿态数据（运动与健身）</h3>
+      <p>在你授权“运动与健身”权限后，NodPlay 通过 Apple 的 CMHeadphoneMotionManager 读取 AirPods 的头部姿态，用于识别点头、左右转头等动作并控制播放。固定模式与随身模式使用同一份姿态数据流。该数据仅在设备内存中实时处理，<strong>不写入磁盘、不上传</strong>。</p>
+      <p>你可以随时在 iOS「设置 → 隐私与安全性 → 运动与健身」中关闭对 NodPlay 的授权。关闭后头部控制将不可用，其他功能不受影响。</p>
+
+      <h3>2. Apple Music（MusicKit）</h3>
+      <p>在你授权后，NodPlay 通过 Apple 的 MusicKit 读取你的 Apple Music 歌单、推荐和最近播放，用于在 App 内展示与播放。NodPlay <strong>不会修改你的音乐资料库</strong>，也不会把上述数据发送到我们的服务器（我们没有服务器）。</p>
+      <p>你与 Apple Music 的关系受 Apple 的服务条款与隐私政策约束。你可以随时在 iOS 设置中撤销 NodPlay 对「媒体与 Apple Music」的访问。</p>
+
+      <h3>3. 本地曲库与偏好设置</h3>
+      <p>内置曲库音频、你选择的模式（固定 / 随身）、检测灵敏度、语言等设置保存在你的设备上（App 沙盒与 UserDefaults）。试用起算时间与解锁状态保存在 Keychain，并以 UserDefaults 兜底。删除 App 即删除这些本机数据。</p>
+
+      <h3>4. 购买信息</h3>
+      <p>头部姿态控制自首次校准成功起可免费试用 48 小时。试用结束后，可通过 Apple App Store 一次性内购（StoreKit）永久解锁。支付由 Apple 处理，我们<strong>不接触</strong>你的支付方式、账单地址或 Apple 账户密码。App 只在本机保存试用与解锁状态，用于重启后保持解锁和「恢复购买」。</p>
+
+      <h3>5. 诊断日志与崩溃记录</h3>
+      <p>为排查问题，NodPlay 会在本机保存运行日志、手势采集日志和崩溃记录。它们只保存在 App 沙盒内，<strong>不会自动上传</strong>；只有你主动导出时，文件才会离开设备。</p>
+
+      <h3>6. 我们不收集的信息</h3>
+      <ul>
+        <li>姓名、手机号、电子邮箱、通讯地址；</li>
+        <li>位置、通讯录、照片、麦克风内容；</li>
+        <li>广告标识符（IDFA/IDFV）或用于广告的数据；</li>
+        <li>跨 App、跨网站的浏览或使用行为。</li>
+      </ul>
+      <p>NodPlay 不接入第三方广告 SDK，也不接入第三方分析 SDK，不进行任何形式的用户追踪。</p>
+
+      <h2>二、第三方</h2>
+      <ul>
+        <li><strong>Apple</strong>：App Store 与 StoreKit 处理支付；MusicKit 提供 Apple Music 数据；iOS 提供「运动与健身」权限。Apple 对上述信息的处理受其隐私政策约束（<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>）。</li>
+        <li>除 Apple 外，NodPlay 不向任何其他第三方提供或共享你的信息。</li>
+      </ul>
+
+      <h2>三、存储与跨境传输</h2>
+      <p>NodPlay 没有自有服务器，不向任何服务器传输你的个人数据，因此我们不存在个人信息出境的情形。本机数据保存在你的设备上，直到你删除 App 或清除相关数据。</p>
+
+      <h2>四、你的权利与选择</h2>
+      <ul>
+        <li><strong>删除：</strong>删除 App 即可删除全部本机数据。购买记录由 Apple 保存，可在 App Store 账户的购买记录中查看。</li>
+        <li><strong>撤回授权：</strong>在 iOS 设置中关闭「运动与健身」或「媒体与 Apple Music」权限。</li>
+        <li><strong>咨询与投诉：</strong>通过下方邮箱联系我们。我们会在合理期限内答复。</li>
+      </ul>
+
+      <h2>五、儿童</h2>
+      <p>NodPlay 不面向儿童收集个人信息，也不会在知情情况下收集不满 14 周岁儿童的个人信息。如果你认为我们持有了此类信息，请联系我们，我们会尽快处理。</p>
+
+      <h2>六、政策更新</h2>
+      <p>我们可能更新本政策。更新后的版本会发布在本页，并更新顶部的生效日期；涉及权利变化的重大变更，我们会在 App 内或本页显著位置提示。</p>
+
+      <h2>七、适用法律</h2>
+      <p>本政策适用中华人民共和国法律（不含冲突规范）。你所在国家或地区的强制性消费者保护法律可能赋予你额外权利，本政策不排除这些权利。</p>
+
+      <h2>八、联系我们</h2>
+      <p>邮箱：<a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+    </article>
+
+    <!-- 繁體中文 -->
+    <article class="lang-block" data-blk="zh-Hant">
+      <p class="eyebrow">法律 · 隱私</p>
+      <h1>隱私權政策</h1>
+      <p class="meta">生效日期 2026 年 12 月 7 日 · 適用於 NodPlay iOS App 1.0</p>
+      <p class="lead">NodPlay 是一款執行於 iPhone 的頭部手勢音樂播放器。一句話說明：<strong>NodPlay 沒有自有伺服器，不收集、不上傳你的個人資料。</strong></p>
+      <p class="lead">本政策說明 NodPlay 會接觸哪些資訊、為什麼接觸，以及你如何控制它們。</p>
+
+      <div class="box">
+        <p><strong>營運者：</strong>NodPlay 獨立開發者（以下簡稱「我們」）</p>
+        <p><strong>聯絡信箱：</strong><a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+      </div>
+
+      <h2>一、我們處理的資訊</h2>
+
+      <h3>1. 頭部姿態資料（動作與健身）</h3>
+      <p>在你授權「動作與健身」權限後，NodPlay 透過 Apple 的 CMHeadphoneMotionManager 讀取 AirPods 的頭部姿態，用於辨識點頭、左右轉頭等動作並控制播放。固定模式與隨身模式使用同一份姿態資料流。該資料僅在裝置記憶體中即時處理，<strong>不寫入磁碟、不上傳</strong>。</p>
+      <p>你可以隨時在 iOS「設定 → 隱私權與安全性 → 動作與健身」中關閉對 NodPlay 的授權。關閉後頭部控制將無法使用，其他功能不受影響。</p>
+
+      <h3>2. Apple Music（MusicKit）</h3>
+      <p>在你授權後，NodPlay 透過 Apple 的 MusicKit 讀取你的 Apple Music 歌單、推薦和最近播放，用於在 App 內顯示與播放。NodPlay <strong>不會修改你的音樂資料庫</strong>，也不會把上述資料傳送到我們的伺服器（我們沒有伺服器）。</p>
+      <p>你與 Apple Music 的關係受 Apple 的服務條款與隱私權政策約束。你可以隨時在 iOS 設定中撤銷 NodPlay 對「媒體與 Apple Music」的存取。</p>
+
+      <h3>3. 本地曲庫與偏好設定</h3>
+      <p>內建曲庫音訊、你選擇的模式（固定 / 隨身）、偵測靈敏度、語言等設定儲存在你的裝置上（App 沙盒與 UserDefaults）。試用起算時間與解鎖狀態儲存在 Keychain，並以 UserDefaults 備援。刪除 App 即刪除這些本機資料。</p>
+
+      <h3>4. 購買資訊</h3>
+      <p>頭部姿態控制自首次校準成功起可免費試用 48 小時。試用結束後，可透過 Apple App Store 一次性內購（StoreKit）永久解鎖。付款由 Apple 處理，我們<strong>不會接觸</strong>你的付款方式、帳單地址或 Apple 帳號密碼。App 只在本機保存試用與解鎖狀態，用於重新啟動後保持解鎖和「恢復購買」。</p>
+
+      <h3>5. 診斷日誌與當機記錄</h3>
+      <p>為排查問題，NodPlay 會在本機保存執行日誌、手勢擷取日誌和當機記錄。它們只保存在 App 沙盒內，<strong>不會自動上傳</strong>；只有你主動匯出時，檔案才會離開裝置。</p>
+
+      <h3>6. 我們不收集的資訊</h3>
+      <ul>
+        <li>姓名、手機號碼、電子郵件、通訊地址；</li>
+        <li>位置、通訊錄、照片、麥克風內容；</li>
+        <li>廣告識別碼（IDFA/IDFV）或用於廣告的資料；</li>
+        <li>跨 App、跨網站的瀏覽或使用行為。</li>
+      </ul>
+      <p>NodPlay 不接入第三方廣告 SDK，也不接入第三方分析 SDK，不進行任何形式的追蹤。</p>
+
+      <h2>二、第三方</h2>
+      <ul>
+        <li><strong>Apple</strong>：App Store 與 StoreKit 處理付款；MusicKit 提供 Apple Music 資料；iOS 提供「動作與健身」權限。Apple 對上述資訊的處理受其隱私權政策約束（<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>）。</li>
+        <li>除 Apple 外，NodPlay 不向任何其他第三方提供或分享你的資訊。</li>
+      </ul>
+
+      <h2>三、儲存與跨境傳輸</h2>
+      <p>NodPlay 沒有自有伺服器，不向任何伺服器傳輸你的個人資料，因此我們不存在個人資料跨境傳輸的情形。本機資料儲存在你的裝置上，直到你刪除 App 或清除相關資料。</p>
+
+      <h2>四、你的權利與選擇</h2>
+      <ul>
+        <li><strong>刪除：</strong>刪除 App 即可刪除全部本機資料。購買記錄由 Apple 保存，可在 App Store 帳號的購買記錄中查看。</li>
+        <li><strong>撤銷授權：</strong>在 iOS 設定中關閉「動作與健身」或「媒體與 Apple Music」權限。</li>
+        <li><strong>諮詢與申訴：</strong>透過下方信箱聯絡我們。我們會在合理期限內回覆。</li>
+      </ul>
+
+      <h2>五、兒童</h2>
+      <p>NodPlay 不向兒童收集個人資料，也不會在知情情況下收集未滿 14 歲兒童的個人資料。如果你認為我們持有此類資料，請聯絡我們，我們會盡快處理。</p>
+
+      <h2>六、政策更新</h2>
+      <p>我們可能更新本政策。更新後的版本會發布在本頁，並更新頂部的生效日期；涉及權利變更的重大變更，我們會在 App 內或本頁顯著位置提示。</p>
+
+      <h2>七、適用法律</h2>
+      <p>本政策適用中華人民共和國法律（不含衝突規範）。你所在國家或地區的強制性消費者保護法律可能賦予你額外權利，本政策不排除這些權利。</p>
+
+      <h2>八、聯絡我們</h2>
+      <p>信箱：<a href="mailto:xuexingtai@pku.edu.cn">xuexingtai@pku.edu.cn</a></p>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer__bottom" style="margin-top:0;border-top:0;padding-top:0">
+      <span>© 2026 NodPlay</span>
+      <span style="display:flex;gap:18px;flex-wrap:wrap">
+        <a href="privacy.html"><span class="l-en">Privacy</span><span class="l-hans">隐私政策</span><span class="l-hant">隱私權政策</span></a>
+        <a href="terms.html"><span class="l-en">Terms</span><span class="l-hans">使用条款</span><span class="l-hant">使用條款</span></a>
+        <a href="support.html"><span class="l-en">Support</span><span class="l-hans">支持</span><span class="l-hant">支援</span></a>
+        <a href="index.html"><span class="l-en">Home</span><span class="l-hans">首页</span><span class="l-hant">首頁</span></a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/lang.js"></script>
+</body>
+</html>
