@@ -46,7 +46,7 @@ if(t)document.title=t;})();
         <button type="button" data-setlang="zh-Hans" aria-pressed="false">简</button>
         <button type="button" data-setlang="zh-Hant" aria-pressed="false">繁</button>
       </div>
-      <a class="btn btn--solid btn--sm" href="https://apps.apple.com/app/id6841477910"><span class="l-en">Download</span><span class="l-hans">下载</span><span class="l-hant">下載</span></a>
+      <a class="btn btn--solid btn--sm" data-appstore href="https://apps.apple.com/us/app/id6841477910"><span class="l-en">Download</span><span class="l-hans">下载</span><span class="l-hant">下載</span></a>
     </div>
   </div>
 </header>
@@ -69,7 +69,7 @@ if(t)document.title=t;})();
           <span class="lang-block" data-blk="zh-Hant">點頭播放或暫停，左右轉頭切換歌曲。NodPlay 把 AirPods 的頭部動作變成播放控制：200 首本地精選、四種情緒，想聽的時候還能接上 Apple Music。</span>
         </p>
         <div class="hero__actions">
-          <a class="btn btn--solid" href="https://apps.apple.com/app/id6841477910"><span class="l-en">Download on the App Store</span><span class="l-hans">在 App Store 下载</span><span class="l-hant">在 App Store 下載</span></a>
+          <a class="btn btn--solid" data-appstore href="https://apps.apple.com/us/app/id6841477910"><span class="l-en">Download on the App Store</span><span class="l-hans">在 App Store 下载</span><span class="l-hant">在 App Store 下載</span></a>
           <a class="btn btn--ghost" href="#features"><span class="l-en">See how it works</span><span class="l-hans">看看怎么用</span><span class="l-hant">看看怎麼用</span></a>
         </div>
         <p class="hero__note"><span class="dot"></span>
@@ -167,7 +167,10 @@ if(t)document.title=t;})();
         <article class="mode">
           <div class="mode__art mode__art--walk">
             <span class="mode__tag"><span class="dot"></span><span class="l-en">On the Go</span><span class="l-hans">随身模式</span><span class="l-hant">隨身模式</span></span>
-            <img src="img/promo-on-the-go-card.jpg" width="1024" height="1178" loading="lazy" alt="A character walking with a coffee, phone glowing in a pocket and a player card floating beside">
+            <picture>
+              <source type="image/webp" srcset="img/promo-on-the-go-card-640.webp 640w, img/promo-on-the-go-card.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1228px) calc(50vw - 32px), 582px">
+              <img src="img/promo-on-the-go-card.jpg" width="1024" height="1178" decoding="async" alt="A character walking with a coffee, phone glowing in a pocket and a player card floating beside">
+            </picture>
           </div>
           <div class="mode__body">
             <h3><span class="l-en">Walking &amp; pocket</span><span class="l-hans">走路与口袋</span><span class="l-hant">走路與口袋</span></h3>
@@ -185,7 +188,10 @@ if(t)document.title=t;})();
         <article class="mode">
           <div class="mode__art">
             <span class="mode__tag"><span class="dot"></span><span class="l-en">Fixed Mode</span><span class="l-hans">固定模式</span><span class="l-hant">固定模式</span></span>
-            <img src="img/promo-fixed-card.jpg" width="1024" height="1178" loading="lazy" alt="A character at a desk with a phone on a stand and green head-motion arrows">
+            <picture>
+              <source type="image/webp" srcset="img/promo-fixed-card-640.webp 640w, img/promo-fixed-card.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1228px) calc(50vw - 32px), 582px">
+              <img src="img/promo-fixed-card.jpg" width="1024" height="1178" decoding="async" alt="A character at a desk with a phone on a stand and green head-motion arrows">
+            </picture>
           </div>
           <div class="mode__body">
             <h3><span class="l-en">Desk &amp; dock</span><span class="l-hans">桌面与支架</span><span class="l-hant">桌面與支架</span></h3>
@@ -391,7 +397,7 @@ if(t)document.title=t;})();
         <span class="lang-block" data-blk="zh-Hant">點頭、轉頭，手不用離開。NodPlay 已在 App Store 上架。</span>
       </p>
       <div class="actions">
-        <a class="btn btn--solid" href="https://apps.apple.com/app/id6841477910"><span class="l-en">Download on the App Store</span><span class="l-hans">在 App Store 下载</span><span class="l-hant">在 App Store 下載</span></a>
+        <a class="btn btn--solid" data-appstore href="https://apps.apple.com/us/app/id6841477910"><span class="l-en">Download on the App Store</span><span class="l-hans">在 App Store 下载</span><span class="l-hant">在 App Store 下載</span></a>
         <a class="btn btn--ghost" href="support.html"><span class="l-en">Support</span><span class="l-hans">支持</span><span class="l-hant">支援</span></a>
       </div>
     </div>

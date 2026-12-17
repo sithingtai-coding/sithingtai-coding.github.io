@@ -40,11 +40,25 @@
 
   var TITLE_ATTR = { en: "data-title-en", "zh-Hans": "data-title-hans", "zh-Hant": "data-title-hant" };
 
+  // Country-qualified App Store links: a region-less link (/app/id...) is
+  // redirected to the storefront root on desktop browsers, so match the
+  // region to the page language instead.
+  var STORE_URLS = {
+    en: "https://apps.apple.com/us/app/id6841477910",
+    "zh-Hans": "https://apps.apple.com/cn/app/id6841477910",
+    "zh-Hant": "https://apps.apple.com/tw/app/id6841477910"
+  };
+
   function apply(lang) {
     html.setAttribute("data-lang", lang);
     html.setAttribute("lang", lang === "en" ? "en" : (lang === "zh-Hant" ? "zh-Hant" : "zh-CN"));
     var t = html.getAttribute(TITLE_ATTR[lang]);
     if (t) document.title = t;
+    var store = STORE_URLS[lang] || STORE_URLS.en;
+    var appLinks = document.querySelectorAll("a[data-appstore]");
+    for (var j = 0; j < appLinks.length; j++) {
+      appLinks[j].setAttribute("href", store);
+    }
     var btns = document.querySelectorAll("[data-setlang]");
     for (var i = 0; i < btns.length; i++) {
       var on = btns[i].getAttribute("data-setlang") === lang;
